@@ -3,9 +3,9 @@ import fs from "fs";
 import path from "path";
 
 export const mostrarVistaProductos = (req, res) => {
-  res.render("productos", { 
+  res.render("productos", {
     user: req.session.user,
-    useClientJS: true   // <-- para que se cargue cliente.js
+    useClientJS: true
   });
 };
 export const crearProducto = async (req, res) => {
